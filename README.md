@@ -9,7 +9,7 @@ A demo app showcasing Inertia.js v3 features. Built on the Laravel starter kit w
 - **Vue 3** with Composition API and TypeScript
 - **Tailwind CSS 4** + shadcn-vue
 - **Pest 5** with browser testing (Playwright)
-- **pnpm** (^11) for package management
+- **pnpm** (^11 or ^12) for package management
 - **Vite+** for building, linting, and formatting (`pnpm run check`)
 
 ## What's Inside

@@ -145,7 +145,7 @@ usePoll(30000, { only: ['recentActivity'] });
                             >
                                 {{
                                     new Date(
-                                        note.created_at,
+                                        note.created_at!,
                                     ).toLocaleDateString()
                                 }}
                             </time>
