@@ -254,8 +254,7 @@ onUnmounted(() => stopListening.forEach((stop) => stop()));
                         </div>
 
                         <p class="text-sm" data-test="your-vote">
-                            You are <strong>{{ visitor }}</strong
-                            >.
+                            You are <strong>{{ visitor }}</strong>.
                             <template v-if="yourVote">
                                 Your vote:
                                 <strong>{{
