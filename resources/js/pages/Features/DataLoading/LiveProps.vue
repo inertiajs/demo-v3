@@ -260,8 +260,7 @@ onUnmounted(() => stopListening.forEach((stop) => stop()));
                                 <strong>{{
                                     frameworks.find((f) => f.value === yourVote)
                                         ?.label
-                                }}</strong
-                                >. Voting again moves it.
+                                }}</strong>. Voting again moves it.
                             </template>
                             <template v-else>You haven't voted yet.</template>
                         </p>

@@ -55,8 +55,7 @@ const parsedData = computed(
                         <code class="text-xs">user.name</code> becomes
                         <code class="text-xs">{{
                             '{ user: { name: ... } }'
-                        }}</code
-                        >.
+                        }}</code>.
                     </template>
 
                     <Form
